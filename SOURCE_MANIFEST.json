@@ -1,7 +1,7 @@
 {
   "schema": "terminal-nonrender.void-matrix.source-manifest",
   "state": "SOURCE_SEALED",
-  "created_utc": "2026-07-26T02:10:10Z",
+  "created_utc": "2026-07-26T03:10:46Z",
   "live_api_calls_during_implementation_and_verification": 0,
   "target_model_count": 11,
   "deterministic_confirmatory_slot_count": 31430,
@@ -28,8 +28,8 @@
   "files": [
     {
       "path": "README.md",
-      "bytes": 6501,
-      "sha256": "72450e1578df26a67d39dba411896f6886d445e98791745fdef23ee8c38abe0d"
+      "bytes": 6502,
+      "sha256": "6c116cf4a8c90babecb12042d3fdfb43ab5d4bcfc5b76382dd7ee136313adf5c"
     },
     {
       "path": "tests/test_async_runner.py",

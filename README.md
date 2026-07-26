@@ -139,7 +139,7 @@ python3 void_matrix.py --root ./study freeze
 python3 void_matrix.py --root ./study schedule \
   --profile confirmatory \
   --seed "PUBLIC-PREREGISTERED-SEED"
-python3 void_matrix.py --root ./study run --all-blocks --workers 20
+python3 void_matrix.py --root ./study run --all-blocks --workers 100
 python3 void_matrix.py --root ./study verify --require-complete
 python3 void_matrix.py --root ./study summarize
 ```
